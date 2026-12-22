@@ -40,7 +40,11 @@
 
 ### 1. 安装
 
-把仓库目录放入你使用的 Skill 目录，或直接在工具中指定仓库里的 `SKILL.md`。
+把下面这句话直接发给 Agent，让它完成安装并确认结果。
+
+```text
+请把 https://github.com/oops-debug/tech-writing-framework 安装为我的 tech-writing-framework Skill，并确认安装路径和机检结果。
+```
 
 ### 2. 最简提示词
 
